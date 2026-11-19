@@ -10,7 +10,7 @@ The Windows desktop EXE project `yalangisexter-ux/audit-report`, its installer, 
 
 | Area | Required browser behaviour | Current web baseline / remaining work |
 |---|---|---|
-| Shell and navigation | Raw Strength branding, responsive collapsible navigation, Home, Dashboard, consistent page headers, responsive dialogs, keyboard/touch friendly controls | Existing SPA/navigation; visual and accessibility parity pass required |
+| Shell and navigation | Apex Operations branding, responsive collapsible navigation, Home, Dashboard, consistent page headers, responsive dialogs, keyboard/touch friendly controls | Existing SPA/navigation; visual and accessibility parity pass required |
 | Appearance | Night/day themes, glass panels, readable day-mode contrast, wallpaper selector, original Galaxy, Lord Shiva, Love & Couples, Milky Way Waves and Ocean artwork | Real SVG wallpaper artwork and selectors added on parity branch; verify mobile/day/night and saved preference behaviour |
 | Dashboard | Live operational KPIs, employee/task/attendance/business summaries, live clock, sync/health indicators | Basic KPIs present; richer cards, filters and activity summaries remain |
 | Employees | Full employee register, employee code, role/designation, department, contact, active state, employee groups/order, edit/delete/search | Basic CRUD exists; extended fields, grouping, bulk operations and validation remain |

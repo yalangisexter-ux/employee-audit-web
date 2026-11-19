@@ -1,6 +1,6 @@
 # Employee Audit Manager — Independent Web App
 
-Standalone web application for **Raw Strength Calisthenics — Employee Audit Manager**.
+Standalone web application for **Apex Operations — Employee Audit Manager**.
 
 This repository is independent of the Windows desktop EXE, installer, updater, and the `yalangisexter-ux/audit-report` repository. Do not use this web deployment to modify desktop releases.
 
